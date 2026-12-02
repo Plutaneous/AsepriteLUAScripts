@@ -83,7 +83,8 @@ If your original sprite contains 8 frames, each measuring 32 × 32 pixels, the r
 Creates a faux-3D axial rolling animation from a single top-down spaceship sprite.
 
 ![Spaceship Axial Roll 2.5D](Axial_Roll_2_5_D.gif)
-Exact Output of Script. No Editing.
+
+↑Exact Output of Script. No Editing.
 
 ## Overview
 
