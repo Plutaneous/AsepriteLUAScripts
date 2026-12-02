@@ -74,7 +74,7 @@ If your original sprite contains 8 frames, each measuring 32 × 32 pixels, the r
 
 ---
 
-# 2. Spaceship Axial Roll (2.5D)
+# 2. Axial Roll (2.5D)
 
 **Axial_Roll_2_5D.lua**
 
